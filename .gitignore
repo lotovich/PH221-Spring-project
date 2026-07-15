@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw experiment videos — too large for GitHub (>100 MB limit)
+*.mov
+*.MOV
+all_videos.zip
